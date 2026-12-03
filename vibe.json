@@ -1,0 +1,18 @@
+{
+  "name": "ESP-NOW Mesh Firmware",
+  "slug": "esp-now",
+  "appType": "esp32_firmware",
+  "version": "1.0.0",
+  "category": "hardware",
+  "price": "1.99",
+  "description": "Off-grid ESP-NOW voice and text mesh firmware for ESP32-S3 Watch, 2.8 Touch-LCD, and ESP32-C3. Compiled from audited Arduino C++ source and flashable via USB-C OTG.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "firmwareName": "esp-now-firmware-v1.0.bin",
+  "networkAllow": [],
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png"
+  ]
+}
